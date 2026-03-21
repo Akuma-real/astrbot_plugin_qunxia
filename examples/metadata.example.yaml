@@ -1,0 +1,6 @@
+name: astrbot_plugin_qunxia
+display_name: Qunxia
+desc: AstrBot 通用插件骨架，后续承载 qunxia 功能
+version: v0.1.0
+author: Akuma
+repo: https://github.com/Akuma-real/astrbot_plugin_qunxia.git

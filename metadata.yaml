@@ -1,0 +1,7 @@
+name: astrbot_plugin_qunxia
+display_name: 群匣
+desc: 群管、Bilibili 解析与词库一体化 AstrBot 插件
+version: 0.2.2
+author: Akuma
+repo: https://github.com/Akuma-real/astrbot_plugin_qunxia.git
+astrbot_version: ">=4.9.2"

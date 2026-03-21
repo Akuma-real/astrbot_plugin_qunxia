@@ -1,0 +1,5 @@
+{
+  "enabled": true,
+  "default_reply": "插件骨架已初始化，可开始接入真实功能。",
+  "verbose_logging": false
+}
